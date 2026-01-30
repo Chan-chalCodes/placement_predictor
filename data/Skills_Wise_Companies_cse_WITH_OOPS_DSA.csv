@@ -1,0 +1,61 @@
+Skill,Company,Job_Role,Min_Package_LPA,Max_Package_LPA
+C Programming,TCS,ASE,3,4
+C Programming,HCLTech,Embedded Engineer,3,4.5
+C Programming,L&T Technology Services,Trainee Engineer,4,6
+C Programming,Bosch,Embedded Engineer,4,7
+C Programming,Samsung R&D,Software Engineer,6,10
+C Programming,Intel India,System Software Engineer,8,20
+C Programming,Qualcomm India,Firmware Engineer,10,22
+C Programming,Cisco India,Network Software Engineer,7,18
+C Programming,Persistent Systems,Software Engineer,4,6
+C Programming,Western Digital,Embedded Engineer,6,12
+C++,Microsoft,SDE-1,12,22
+C++,Adobe,Software Engineer,10,18
+C++,IBM,Developer,5,9
+C++,Nvidia,System Software Engineer,15,30
+C++,Qualcomm,C++ Engineer,10,22
+C++,Bosch,Embedded C++ Engineer,5,8
+C++,Nokia,Network Software Engineer,6,10
+C++,Ericsson,C++ Developer,6,12
+C++,Persistent Systems,C++ Developer,4,6
+C++,Samsung R&D,Software Engineer,6,10
+Java,Infosys,Java Developer,3.6,5
+Java,TCS,Backend Developer,3,4
+Java,Wipro,Project Engineer,3,4.5
+Java,Capgemini,Software Engineer,4,6
+Java,Accenture,Application Developer,4,6.5
+Java,Cognizant,Java Engineer,4,7
+Java,Oracle,Associate Software Engineer,8,15
+Java,Flipkart,Backend Engineer,8,18
+Java,Amazon,SDE-1,9,18
+Java,Barclays,Java Developer,6,12
+Python,Google,Software Engineer,15,25
+Python,Amazon,SDE-1,9,18
+Python,Microsoft,Software Engineer,12,22
+Python,Flipkart,Backend Engineer,8,16
+Python,Swiggy,Backend Engineer,7,15
+Python,Zoho,Software Developer,5,8
+Python,Freshworks,Software Engineer,6,10
+Python,Infosys,Python Developer,4,6
+Python,Razorpay,Backend Engineer,10,20
+Python,Byju’s,Data Engineer,6,10
+Full Stack,Razorpay,Full Stack Engineer,10,20
+Full Stack,Swiggy,Backend Engineer,7,15
+Full Stack,Zomato,Full Stack Developer,6,12
+Full Stack,Groww,Software Engineer,8,16
+Full Stack,Flipkart,Full Stack Engineer,8,18
+Full Stack,Freshworks,Full Stack Engineer,6,10
+Full Stack,Postman,Web Engineer,10,18
+Full Stack,BrowserStack,Full Stack Engineer,8,15
+Full Stack,Unacademy,Web Developer,5,10
+Full Stack,Zoho,Full Stack Developer,5,8
+OOPS + DSA,Google,Software Engineer (SWE),15,25
+OOPS + DSA,Microsoft,SDE-1,12,22
+OOPS + DSA,Amazon,SDE-1,9,18
+OOPS + DSA,Flipkart,Software Engineer,8,16
+OOPS + DSA,Adobe,Software Engineer,10,18
+OOPS + DSA,Paytm,Software Engineer,6,12
+OOPS + DSA,Razorpay,Backend Engineer / SDE,10,20
+OOPS + DSA,Swiggy,SDE,7,15
+OOPS + DSA,Zomato,Backend Engineer,6,14
+OOPS + DSA,BrowserStack,Software Engineer,8,15

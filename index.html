@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Placement Predictor - Smart Career Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loader">
+            <div class="ai-loader">
+                <i class="fas fa-brain"></i>
+                <div class="pulse"></div>l̥ō
+            </div>
+            <h2>AI Placement Predictor</h2>
+            <p>Initializing AI Systems...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-robot"></i>
+                <span>AI Career Guide</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active"><i class="fas fa-home"></i> Home</a>
+                <a href="#predict" class="nav-link"><i class="fas fa-chart-line"></i> Predict</a>
+                <a href="#test" class="nav-link"><i class="fas fa-file-alt"></i> AI Test</a>
+                <a href="#progress" class="nav-link"><i class="fas fa-chart-bar"></i> Progress</a>
+                <a href="#resources" class="nav-link"><i class="fas fa-book"></i> Study</a>
+            </div>
+            <div class="user-section">
+                <div id="userInfo" class="user-info" style="display: none;">
+                    <span id="userName"></span>
+                    <button id="logoutBtn" class="btn-small"><i class="fas fa-sign-out-alt"></i></button>
+                </div>
+                <button id="loginBtn" class="btn btn-outline"><i class="fas fa-sign-in-alt"></i> Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Auth Modal -->
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <div class="auth-container">
+                <div class="auth-header">
+                    <h2><i class="fas fa-user-shield"></i> Welcome</h2>
+                    <p>Enter your details to continue</p>
+                </div>
+                <div class="auth-form">
+                    <div class="form-group">
+                        <label><i class="fas fa-user"></i> Your Name</label>
+                        <input type="text" id="userNameInput" placeholder="Enter your name" value="Demo User">
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-envelope"></i> Email (Optional)</label>
+                        <input type="email" id="userEmail" placeholder="you@example.com">
+                    </div>
+                    <button id="startDemo" class="btn btn-primary btn-block">
+                        <i class="fas fa-rocket"></i> Start AI Demo
+                    </button>
+                    <p class="demo-note">No password required for demo</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>AI-Powered Career Success Platform</h1>
+                    <p class="subtitle">Get AI-generated tests, personalized predictions, and smart career guidance based on your skills.</p>
+                    
+                    <div class="ai-features">
+                        <div class="feature">
+                            <i class="fas fa-robot"></i>
+                            <h3>AI Test Generation</h3>
+                            <p>Unique questions every time</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-brain"></i>
+                            <h3>Smart Evaluation</h3>
+                            <p>AI-powered answer checking</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>Progress Tracking</h3>
+                            <p>Visual graphs & analytics</p>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-buttons">
+                        <button id="startNow" class="btn btn-primary btn-large">
+                            <i class="fas fa-play"></i> Start Free Assessment
+                        </button>
+                        <button id="watchDemo" class="btn btn-outline btn-large">
+                            <i class="fas fa-video"></i> See AI in Action
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="ai-visual">
+                        <div class="pulse-circle"></div>
+                        <i class="fas fa-brain"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Profile Section -->
+        <section id="profile" class="section" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-user-cog"></i> Build Your Profile</h2>
+                    <p>Tell us about your skills and background</p>
+                </div>
+                
+                <div class="profile-card">
+                    <form id="profileForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label><i class="fas fa-graduation-cap"></i> Education Branch</label>
+                                <select id="branch">
+                                    <option value="CSE">Computer Science</option>
+                                    <option value="IT">Information Technology</option>
+                                    <option value="ECE">Electronics</option>
+                                    <option value="EEE">Electrical</option>
+                                    <option value="ME">Mechanical</option>
+                                    <option value="CE">Civil</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label><i class="fas fa-book"></i> Course</label>
+                                <select id="course">
+                                    <option value="BTech">B.Tech</option>
+                                    <option value="MTech">M.Tech</option>
+                                    <option value="MCA">MCA</option>
+                                    <option value="BCA">BCA</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-briefcase"></i> Experience (Months)</label>
+                            <div class="slider-container">
+                                <input type="range" id="experience" min="0" max="60" value="0">
+                                <div class="slider-labels">
+                                    <span>0</span>
+                                    <span id="expValue">0 months</span>
+                                    <span>60</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-tools"></i> Your Technical Skills</label>
+                            <div class="skills-input-area">
+                                <textarea id="skillsInput" placeholder="Type skills and press Enter (e.g., Python, React, SQL, Machine Learning)"></textarea>
+                                <div class="input-hint">
+                                    <i class="fas fa-lightbulb"></i> Add at least 3 skills for best results
+                                </div>
+                            </div>
+                            
+                            <div class="skills-suggestions">
+                                <p>Popular Skills:</p>
+                                <div class="skill-chips">
+                                    <span class="chip" data-skill="python">Python</span>
+                                    <span class="chip" data-skill="java">Java</span>
+                                    <span class="chip" data-skill="javascript">JavaScript</span>
+                                    <span class="chip" data-skill="react">React</span>
+                                    <span class="chip" data-skill="sql">SQL</span>
+                                    <span class="chip" data-skill="machine learning">ML</span>
+                                    <span class="chip" data-skill="aws">AWS</span>
+                                    <span class="chip" data-skill="docker">Docker</span>
+                                </div>
+                            </div>
+                            
+                            <div class="skills-tags" id="skillsTags">
+                                <!-- Skills will appear here -->
+                            </div>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="button" id="generateTestBtn" class="btn btn-primary btn-large">
+                                <i class="fas fa-file-alt"></i> Generate AI Test
+                            </button>
+                            <button type="button" id="getPredictionBtn" class="btn btn-outline btn-large">
+                                <i class="fas fa-chart-line"></i> Get Placement Prediction
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prediction Results -->
+        <section id="predict" class="section" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-chart-line"></i> Placement Prediction</h2>
+                    <p>AI-powered salary estimates and recommendations</p>
+                </div>
+                
+                <div class="prediction-results" id="predictionResults">
+                    <!-- Results will be loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Test Interface -->
+        <div id="testInterface" style="display: none;">
+            <!-- Test will be loaded here dynamically -->
+        </div>
+
+        <!-- Test Results -->
+        <section id="testResults" class="section" style="display: none;">
+            <div class="container">
+                <div class="results-container" id="resultsContainer">
+                    <!-- Test results will be loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Progress Tracking -->
+        <section id="progress" class="section" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-chart-bar"></i> Your Progress</h2>
+                    <p>Track your improvement over time</p>
+                </div>
+                
+                <div class="progress-dashboard" id="progressDashboard">
+                    <!-- Progress charts will be loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Study Resources -->
+        <section id="resources" class="section" style="display: none;">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-book"></i> AI Study Plan</h2>
+                    <p>Personalized learning resources</p>
+                </div>
+                
+                <div class="resources-container" id="resourcesContainer">
+                    <!-- Study resources will be loaded here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-robot"></i> AI Career Guide</h3>
+                    <p>Powered by Gemini AI & Machine Learning</p>
+                    <div class="tech-tags">
+                        <span class="tag">AI</span>
+                        <span class="tag">ML</span>
+                        <span class="tag">Education</span>
+                        <span class="tag">Career</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Features</h4>
+                    <a href="#predict">Placement Predictor</a>
+                    <a href="#test">AI Tests</a>
+                    <a href="#progress">Progress Tracking</a>
+                    <a href="#resources">Study Plans</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <a href="#" onclick="showNotification('Contact: support@aicareerguide.com', 'info')">Contact</a>
+                    <a href="#" onclick="showNotification('FAQ coming soon!', 'info')">FAQ</a>
+                    <a href="#" onclick="showNotification('Documentation available soon', 'info')">Docs</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 AI Career Guide | Powered by Google Gemini AI</p>
+                <p class="api-note">Using AIzaSyBoy6SggG3JaU3_AlFOi9kiBsABXGnlaF0</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notifications -->
+    <div id="notificationArea"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

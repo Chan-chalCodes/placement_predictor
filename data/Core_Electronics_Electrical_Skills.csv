@@ -1,0 +1,81 @@
+Domain,Skill,Company,Job_Role,Min_Package_LPA,Max_Package_LPA
+Electronics,Analog/Digital + Signals,Texas Instruments,Analog Design Engineer,10,20
+Electronics,Analog/Digital + Signals,Analog Devices,Signal Processing Engineer,8,18
+Electronics,Analog/Digital + Signals,Qualcomm,Signal Processing Engineer,10,22
+Electronics,Analog/Digital + Signals,Intel India,Hardware Engineer,8,18
+Electronics,Analog/Digital + Signals,Nvidia,Signal Engineer,12,25
+Electronics,Analog/Digital + Signals,Samsung R&D,Hardware Engineer,6,12
+Electronics,Analog/Digital + Signals,Broadcom,RF / Signal Engineer,10,22
+Electronics,Analog/Digital + Signals,Bosch,Electronics Engineer,4,8
+Electronics,Analog/Digital + Signals,L&T Technology Services,Electronics Design Engineer,4,7
+Electronics,Analog/Digital + Signals,Tata Elxsi,Embedded Signal Engineer,4.5,8
+Electronics,Microprocessors + VLSI,Intel India,VLSI Design Engineer,10,22
+Electronics,Microprocessors + VLSI,Qualcomm,SoC Engineer,12,25
+Electronics,Microprocessors + VLSI,Nvidia,Chip Design Engineer,15,30
+Electronics,Microprocessors + VLSI,AMD India,Hardware Design Engineer,12,24
+Electronics,Microprocessors + VLSI,Texas Instruments,VLSI Engineer,10,20
+Electronics,Microprocessors + VLSI,Samsung Semiconductor,VLSI Engineer,8,18
+Electronics,Microprocessors + VLSI,Synopsys,VLSI Verification Engineer,7,14
+Electronics,Microprocessors + VLSI,Cadence,Design Verification Engineer,7,14
+Electronics,Microprocessors + VLSI,MediaTek,SoC Engineer,10,22
+Electronics,Microprocessors + VLSI,Micron,Memory Design Engineer,8,16
+Electronics,MATLAB / Simulink,MathWorks,Application Engineer,8,15
+Electronics,MATLAB / Simulink,Bosch,MATLAB/Simulink Engineer,5,9
+Electronics,MATLAB / Simulink,Tata Elxsi,Simulation Engineer,5,8
+Electronics,MATLAB / Simulink,L&T Technology Services,System Modeling Engineer,4,7
+Electronics,MATLAB / Simulink,Honeywell,Control Systems Engineer,6,10
+Electronics,MATLAB / Simulink,Siemens,Simulation Engineer,6,10
+Electronics,MATLAB / Simulink,General Electric,Systems Engineer,6,12
+Electronics,MATLAB / Simulink,DRDO,Research Engineer,5,8
+Electronics,MATLAB / Simulink,ISRO,Scientist/Engineer,6,10
+Electronics,MATLAB / Simulink,Capgemini Engineering,MATLAB Engineer,4,7
+Electronics,Embedded C,Bosch,Embedded Software Engineer,5,8
+Electronics,Embedded C,Continental,Embedded Engineer,5,9
+Electronics,Embedded C,Qualcomm,Firmware Engineer,10,22
+Electronics,Embedded C,Intel India,Embedded Systems Engineer,8,18
+Electronics,Embedded C,Samsung R&D,Embedded Engineer,6,12
+Electronics,Embedded C,Siemens,Embedded Systems Engineer,6,10
+Electronics,Embedded C,Honeywell,Firmware Engineer,6,10
+Electronics,Embedded C,L&T Technology Services,Embedded Engineer,4,7
+Electronics,Embedded C,Tata Elxsi,Embedded Developer,4.5,8
+Electronics,Embedded C,HCLTech,Embedded Software Engineer,4,6
+Electrical,Power Systems,Siemens,Power Systems Engineer,6,12
+Electrical,Power Systems,ABB India,Electrical Design Engineer,6,12
+Electrical,Power Systems,Schneider Electric,Power Engineer,5,10
+Electrical,Power Systems,L&T,Electrical Engineer,4,8
+Electrical,Power Systems,Tata Power,Power System Engineer,5,9
+Electrical,Power Systems,NTPC,Graduate Engineer Trainee,7,12
+Electrical,Power Systems,BHEL,Engineer Trainee,6,10
+Electrical,Power Systems,GE Power,Electrical Engineer,6,12
+Electrical,Power Systems,Adani Power,Electrical Maintenance Engineer,4,7
+Electrical,Power Systems,Reliance Power,Electrical Engineer,4,7
+Electrical,Control Systems,Siemens,Control Systems Engineer,6,12
+Electrical,Control Systems,ABB,Automation Engineer,6,11
+Electrical,Control Systems,Honeywell,Control Engineer,6,10
+Electrical,Control Systems,Emerson,Control Engineer,6,10
+Electrical,Control Systems,Rockwell Automation,Automation Engineer,6,12
+Electrical,Control Systems,Schneider Electric,Control Engineer,5,9
+Electrical,Control Systems,Yokogawa,Instrumentation Engineer,5,9
+Electrical,Control Systems,L&T Technology Services,Control Systems Engineer,4,7
+Electrical,Control Systems,Tata Elxsi,Control & Simulation Engineer,5,8
+Electrical,Control Systems,Bosch,Control Systems Engineer,5,9
+Electrical,AutoCAD / ETAP,L&T,Electrical Design Engineer,4,7
+Electrical,AutoCAD / ETAP,Tata Projects,Electrical Planning Engineer,4,7
+Electrical,AutoCAD / ETAP,Siemens,Electrical Design Engineer,6,10
+Electrical,AutoCAD / ETAP,ABB,Power Design Engineer,5,9
+Electrical,AutoCAD / ETAP,Schneider Electric,Electrical Design Engineer,5,9
+Electrical,AutoCAD / ETAP,Jacobs Engineering,Electrical Engineer,6,10
+Electrical,AutoCAD / ETAP,AECOM,Electrical Design Engineer,6,10
+Electrical,AutoCAD / ETAP,Worley,Electrical Engineer,5,9
+Electrical,AutoCAD / ETAP,Sterling & Wilson,Electrical Design Engineer,4,7
+Electrical,AutoCAD / ETAP,Kalpataru Projects,Electrical Engineer,4,6
+Electrical,Site + Safety,L&T Construction,Site Electrical Engineer,4,7
+Electrical,Site + Safety,Tata Projects,Site Engineer,4,6
+Electrical,Site + Safety,Shapoorji Pallonji,Site Engineer,4,6
+Electrical,Site + Safety,L&T Power,Electrical Site Engineer,4.5,7
+Electrical,Site + Safety,Kalpataru Power,Site Engineer,4,6
+Electrical,Site + Safety,Adani Infrastructure,Electrical Site Engineer,4,7
+Electrical,Site + Safety,NCC Limited,Site Engineer,3.5,5.5
+Electrical,Site + Safety,Simplex Infrastructures,Site Engineer,3.5,5.5
+Electrical,Site + Safety,ISGEC,Electrical Site Engineer,4,6
+Electrical,Site + Safety,Tata Power EPC,Site Electrical Engineer,4,7

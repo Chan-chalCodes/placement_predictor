@@ -1,0 +1,41 @@
+Domain,Skill,Company,Job_Role,Min_Package_LPA,Max_Package_LPA
+Civil,Structural + RCC + Geotechnical,L&T Construction,Structural Engineer,4.5,8
+Civil,Structural + RCC + Geotechnical,Tata Consulting Engineers,Structural Design Engineer,5,9
+Civil,Structural + RCC + Geotechnical,AECOM,Structural Engineer,6,10
+Civil,Structural + RCC + Geotechnical,Jacobs Engineering,Structural Engineer,6,10
+Civil,Structural + RCC + Geotechnical,Afcons Infrastructure,Structural Engineer,4.5,7.5
+Civil,Structural + RCC + Geotechnical,Shapoorji Pallonji,Structural Engineer,4,7
+Civil,Structural + RCC + Geotechnical,Gammon India,Structural Engineer,4,6.5
+Civil,Structural + RCC + Geotechnical,ITD Cementation,Geotechnical Engineer,4,7
+Civil,Structural + RCC + Geotechnical,L&T Geostructure,Geotechnical Engineer,5,8
+Civil,Structural + RCC + Geotechnical,WSP India,Structural / Geotechnical Engineer,6,10
+Civil,AutoCAD / STAAD,Tata Consulting Engineers,Structural Design Engineer,5,9
+Civil,AutoCAD / STAAD,L&T Technology Services,Structural Design Engineer,4,7
+Civil,AutoCAD / STAAD,AECOM,Structural CAD Engineer,6,10
+Civil,AutoCAD / STAAD,Jacobs,Structural Design Engineer,6,10
+Civil,AutoCAD / STAAD,STUP Consultants,Structural Engineer,4,6.5
+Civil,AutoCAD / STAAD,COWI India,Structural Engineer,6,10
+Civil,AutoCAD / STAAD,Systra India,Structural Engineer,5,9
+Civil,AutoCAD / STAAD,Tandon Consultants,Structural Engineer,4,6
+Civil,AutoCAD / STAAD,Consulting Engineering Services,Structural Engineer,4,6.5
+Civil,AutoCAD / STAAD,Meinhardt India,Structural Design Engineer,5,8
+Civil,Site Experience,L&T Construction,Site Engineer,4,7
+Civil,Site Experience,Shapoorji Pallonji,Site Engineer,4,6
+Civil,Site Experience,Afcons Infrastructure,Site Engineer,4.5,7
+Civil,Site Experience,Tata Projects,Site Engineer,4,6
+Civil,Site Experience,NCC Limited,Site Engineer,3.5,5.5
+Civil,Site Experience,Simplex Infrastructures,Site Engineer,3.5,5.5
+Civil,Site Experience,Gammon India,Site Engineer,4,6
+Civil,Site Experience,ITD Cementation,Site Engineer,4,6.5
+Civil,Site Experience,Kalpataru Projects,Site Engineer,4,6
+Civil,Site Experience,HCC,Site Engineer,4,6.5
+Civil,Govt Norms (IS/CPWD/IRC/PWD),CPWD (Contracts),Junior Engineer,4,6
+Civil,Govt Norms (IS/CPWD/IRC/PWD),State PWD,Assistant Engineer,4,6.5
+Civil,Govt Norms (IS/CPWD/IRC/PWD),NBCC,Project Engineer,5,8
+Civil,Govt Norms (IS/CPWD/IRC/PWD),IRCON International,Civil Engineer,5,9
+Civil,Govt Norms (IS/CPWD/IRC/PWD),RITES,Structural / QA Engineer,5,9
+Civil,Govt Norms (IS/CPWD/IRC/PWD),RVNL,Site / QA Engineer,5,8
+Civil,Govt Norms (IS/CPWD/IRC/PWD),NHAI (Consultants),Highway Engineer,5,9
+Civil,Govt Norms (IS/CPWD/IRC/PWD),L&T Infrastructure,QA/QC Engineer,4.5,7
+Civil,Govt Norms (IS/CPWD/IRC/PWD),Tata Projects,Planning / QA Engineer,4,7
+Civil,Govt Norms (IS/CPWD/IRC/PWD),Afcons Infrastructure,Project Engineer,4.5,8

@@ -1,0 +1,31 @@
+Domain,Skill,Company,Job_Role,Min_Package_LPA,Max_Package_LPA
+IT,Java / Python,TCS,Software Developer,3,4
+IT,Java / Python,Infosys,Specialist Programmer,4,6
+IT,Java / Python,Wipro,Project Engineer,3,4.5
+IT,Java / Python,Accenture,Application Developer,4,6.5
+IT,Java / Python,Cognizant,Software Engineer,4,7
+IT,Java / Python,Capgemini,Software Engineer,4,6
+IT,Java / Python,IBM,Software Developer,5,9
+IT,Java / Python,Oracle,Associate Software Engineer,8,15
+IT,Java / Python,Amazon,SDE-1,9,18
+IT,Java / Python,Flipkart,Backend Engineer,8,16
+IT,Web (HTML/CSS/JS),TCS,UI / Web Developer,3,4
+IT,Web (HTML/CSS/JS),Infosys,Frontend Developer,4,6
+IT,Web (HTML/CSS/JS),Accenture,Frontend Engineer,4,6.5
+IT,Web (HTML/CSS/JS),Capgemini,Web Developer,4,6
+IT,Web (HTML/CSS/JS),Wipro,Frontend Engineer,3.5,5
+IT,Web (HTML/CSS/JS),Cognizant,UI Developer,4,6.5
+IT,Web (HTML/CSS/JS),Flipkart,Frontend Engineer,6,12
+IT,Web (HTML/CSS/JS),Swiggy,UI Engineer,6,12
+IT,Web (HTML/CSS/JS),Zomato,Frontend Developer,5,10
+IT,Web (HTML/CSS/JS),Freshworks,Frontend Engineer,6,10
+IT,DBMS + OS Basics,Oracle,SQL / DB Developer,7,15
+IT,DBMS + OS Basics,IBM,Data Engineer,5,10
+IT,DBMS + OS Basics,Infosys,Database Analyst,4,6
+IT,DBMS + OS Basics,TCS,System Analyst,3,4.5
+IT,DBMS + OS Basics,Wipro,Support Engineer,3,4.5
+IT,DBMS + OS Basics,Capgemini,Data Engineer,5,8
+IT,DBMS + OS Basics,Accenture,System Analyst,4.5,7
+IT,DBMS + OS Basics,Cognizant,Database Engineer,4,7
+IT,DBMS + OS Basics,HCLTech,System Engineer,4,6
+IT,DBMS + OS Basics,SAP,Data Consultant,6,12

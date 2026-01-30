@@ -1,0 +1,14 @@
+timestamp,name,email,branch,skills,predicted_package
+2026-01-01 23:49:17,anubhav.gupta_bca24@gla.ac.in,Demo User,anubhav.gupta_bca24@gla.ac.in,CSE,BCA,0,"python, java, javascript, sql",7.4,40
+2026-01-01 23:54:43,sunny@gmail.com,yash ,sunny@gmail.com,IT,BTech,0,"python, java",6.47,60
+2026-01-01 23:55:08,sunny@gmail.com,yash ,sunny@gmail.com,IT,BTech,0,"python, java",6.19,60
+2026-01-02 01:56:20,sunny.gupta_bca24@gla.ac.in,Demo ju,sunny.gupta_bca24@gla.ac.in,CSE,MTech,12,"python, java, react, machine learning, javascript",7.65,20
+2026-01-04 21:00:16,anubhav.gupta_bca24@gla.ac.in,anu,anubhav.gupta_bca24@gla.ac.in,CSE,BCA,0,"python, java, dsa, sql, html, css, js",9.51,50
+2026-01-05 14:19:21,sdjhggyus@hjggf9887gmail.com,newf,sdjhggyus@hjggf9887gmail.com,CSE,BCA,0,"python, java, javascript, sql, machine learning",6.16,0
+2026-01-05 14:20:59,sdjhggyus@hjggf9887gmail.com,newf,sdjhggyus@hjggf9887gmail.com,CSE,BCA,0,"python, c, sql, react, html, css, javascript",6.36,0
+2026-01-08 13:19:17,sdjhggyus@hjggf9887gmail.com,hgftrh,sdjhggyus@hjggf9887gmail.com,CSE,BCA,0,"python, html, javascript, react",5.61,0
+2026-01-08 14:31:06,sunnygupta98004@gmail.com,yashi,sunnygupta98004@gmail.com,CSE,BTech,0,"python, java, react",4.95,0
+2026-01-08 14:32:09,sunnygupta98004@gmail.com,Demo User,sunnygupta98004@gmail.com,CSE,BTech,0,"c, python, autocad, iot",5.34,0
+2026-01-09 11:30:46,sunny.h343@gmail.com,tanya ,sunny.h343@gmail.com,CSE,BCA,0,"python, java, full stack, DBMS, Os, SQL, C",6.38,0
+2026-01-12 10:25:26,sunny.h343@gmail.com,harsh,sunny.h343@gmail.com,CSE,BTech,0,"python, java, react",5.01,0
+2026-01-30 12:23:19,anubhav.gupta_bca24@gla.ac.in,jhguytrd,anubhav.gupta_bca24@gla.ac.in,CSE,BCA,0,"python, java, javascript",6.89,50
